@@ -17,7 +17,7 @@ open_source:
   repo: https://github.com/Townsvilledh/free-agent
 tos: caution
 data_use: Lille's brain runs on free public keyless model routes, so prompts are sent to those third-party endpoints and each route's own data terms apply; that is the reason for tos caution.
-notes: Sign-in is with a Fluid username via WalletConnect. Free APK download via the invite page (signup_url); there are no GitHub Releases. Broad autonomous-agent surface, disclosed plainly - the app declares INTERNET, RECORD_AUDIO, WAKE_LOCK and calendar permissions, a notification-listener service and a boot receiver, and downloads a native engine at runtime; review the source before installing. Disclosure - the contributor is Lille's developer.
+notes: Sign-in with a Fluid username via WalletConnect. APK only from the invite page; no GitHub Releases. Broad agent surface includes microphone, calendar, notification listener, boot receiver, runtime-downloaded native engine. Contributor is Lille's developer.
 affiliation: none
 status: unverified
 last_verified: null
