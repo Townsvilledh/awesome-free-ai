@@ -1,21 +1,23 @@
 id: lille
 name: Lille
 category: chat
-url: https://bitcoin-or-nothing.pages.dev/invite
+url: https://github.com/Townsvilledh/free-agent
 summary: Free open-source autonomous AI agent app for Android with persistent chats and a visible browser panel; no API key to buy.
 free_type: open-source
+signup_url: https://bitcoin-or-nothing.pages.dev/invite
 access:
 - app
 requires:
   account: true
   credit_card: false
   phone: null
-limits: null
+limits: Not published
 open_source:
   license: MIT
   repo: https://github.com/Townsvilledh/free-agent
 tos: caution
-notes: Sign-in is with a Fluid username via WalletConnect. Free APK download via the invite page; there are no GitHub Releases. Disclosure - the contributor is Lille's developer.
+data_use: Lille's brain runs on free public keyless model routes, so prompts are sent to those third-party endpoints and each route's own data terms apply; that is the reason for tos caution.
+notes: Sign-in is with a Fluid username via WalletConnect. Free APK download via the invite page (signup_url); there are no GitHub Releases. Broad autonomous-agent surface, disclosed plainly - the app declares INTERNET, RECORD_AUDIO, WAKE_LOCK and calendar permissions, a notification-listener service and a boot receiver, and downloads a native engine at runtime; review the source before installing. Disclosure - the contributor is Lille's developer.
 affiliation: none
 status: unverified
 last_verified: null
@@ -26,4 +28,5 @@ evidence:
   checked: '2026-12-17'
 - url: https://github.com/Townsvilledh/free-agent
   quote: "free, open-source autonomous AI agent for Android"
+  note: No numeric free limit is published, so limits uses the documented "Not published" form.
   checked: '2026-12-17'
